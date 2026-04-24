@@ -6,14 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mini Pokédex Web</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <main>
         <h1>Mini Pokédex Web</h1>
-        <section class="fondoPokemon">
+        <div class="buscador">
             <input type="text" id="nombre" placeholder="Ingresa el nombre del pokemon">
-            <button id="actualizar" onclick="infoPokemon()">Enviar</button>
+            <button id="actualizar" onclick="infoPokemon()">Buscar</button>
+        </div>
+        <div class="fondoPokemon">
             <p id="nombrePokemon"></p>
             <p id="idPokemon"></p>
             <img src="" alt="" id="imagenPokemon">
@@ -21,8 +24,7 @@
             <p id="tipo2"></p>
             <p id="peso"></p>
             <p id="altura"></p>
-        </section>
-
+        </div>
 
 
 
